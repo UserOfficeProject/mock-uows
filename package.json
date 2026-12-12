@@ -25,7 +25,7 @@
   },
   "type": "module",
   "devDependencies": {
-    "@types/node": "^24.19.2",
+    "@types/node": "^26.6.6",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.0",
     "mockserver-node": "^9.1.0",
