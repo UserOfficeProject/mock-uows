@@ -1,4 +1,4 @@
-FROM node:24.22-alpine AS build
+FROM node:24.23-alpine AS build
 
 USER node
 
@@ -13,7 +13,7 @@ COPY --chown=node:node src ./src
 
 RUN npm run build
 
-FROM node:24.22-alpine
+FROM node:24.23-alpine
 
 USER node
 
